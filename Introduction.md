@@ -16,4 +16,5 @@
                       - The Database. 
                       - It is challenging to obtain test cases that are relevant to the product's target audience. 
 
-**1.4. Definitions:** - Graduate: A person who has just completed their studies and has received recognition of their academic achievement, such as a graduation diploma, to enter the job market.
+**1.4. Definitions:**
+* Graduate: A person who has just completed their studies and has received recognition of their academic achievement, such as a graduation diploma, to enter the job market.
