@@ -1,7 +1,7 @@
 
 
 
-2. References: We have not references.
+
 
 3. SPECIFIC REQUIREMENTS:
 
