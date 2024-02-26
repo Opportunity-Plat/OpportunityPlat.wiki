@@ -1,28 +1,32 @@
 ## External Interfaces
-User Registration Form: Allows new users to create an account; input from users; valid email format for email, at least 8 characters long for password; user-triggered; related to user authentication; screen format with email, password, and optional fields; data formats for email (text) and password (text); "Registration Successful" or error messages.
 
-User Registration Form:
-* Allows new users to create an account.
-* Input from users. 
-* Valid email format for email, at least 8 characters long for a password.
-* Related to user authentication. 
-* Successful confirmation or error messages.
+User Registration Form
+* Description of purpose: Allows new users to create an account.
+* Source of input or destination of output: Input from users. 
+* Valid range, accuracy, and/or tolerance: Email (valid email format), Birthdate (18+) Password (at least 8 characters long).
+* Units of measure: N/A
+* Timing: User-triggered.
+* Relationships to other inputs/outputs: Related to user authentication.
+* Screen formats/organization: Form fields for Name, Email, Birthdate, Title, Graduation Year, University, and Password.
+* Window formats/organization: N/A
+* Data formats: Name (text), Email  (text), Birthdate (date), Title (text), Graduation Year (date), University (text), and Password (text).
+* End messages: Successful confirmation or error messages.
 
-Name of the item; 
-* Description of purpose; 
-* Source of input or destination of output; 
-* Valid range, accuracy, and/or tolerance;
-* Units of measure; 
-* Timing; 
-* Relationships to other inputs/outputs; 
-* Screen formats/organization; 
-* Window formats/organization; 
-* Data formats; 
-* Command formats; 
-* End messages.
+User Login Form
+* Description of purpose: Allows registered users to access their accounts.
+* Source of input or destination of output: Input from users.
+* Valid range, accuracy, and/or tolerance: Email (valid email format), Password (at least 8 characters long).
+* Units of measure: N/A
+* Timing: User-triggered.
+* Relationships to other inputs/outputs: Related to the user authentication.
+* Screen formats/organization: Form fields for an Email and Password.
+* Window formats/organization: N/A
+* Data formats: Email address (text), Password (text).
+* Command formats: N/A
+* End messages: Successful Login or error messages.
 
 
-## Functions
+## Functional requirements
 The platform's functions are: 
 * Register users (Graduate or Career Director).
 * Show current trends in the workplace. 
