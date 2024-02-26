@@ -4,7 +4,7 @@ Our motivation to create this product arises from the urgent need of academic pr
 We want to provide program directors with a powerful tool to make informed decisions and design relevant curricula. Our product seeks to transform the way universities evaluate the relevance of their programs, with results such as improved employability, alignment with the labor market, prediction of future skills,and more effective collaboration with companies.
 
 ### We present our mockup!
-* [See the magic](https://www.figma.com/proto/pIsyLT393OFI9Isi3b2Qdy/OpportunityPlat?type=design&node-id=60-58&t=CwtE7yaJTjcpvKEw-1&scaling=scale-down-width&page-id=0%3A1&starting-point-node-id=60%3A58&mode=design)
+* [See the magic](https://eafit-my.sharepoint.com/:v:/g/personal/srodrigu24_eafit_edu_co/Ed_6WsvhTU9Jn60YtLiIuLIBxUGY8G5E1glsSrgVm9s6mg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vfCjcg)
 
 ### This is our pitch
 * [Get to know us](https://eafit-my.sharepoint.com/:v:/g/personal/srodrigu24_eafit_edu_co/EZnezPnSkyhFoOBtg7HpS2UB-K3noenim_s3aWWSqGmstw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=K3Ng65)
