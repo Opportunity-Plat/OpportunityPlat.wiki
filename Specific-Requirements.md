@@ -67,9 +67,11 @@
 * Response times for loading dashboard data should be less than 10 seconds.
 
 ## Logical database requirements
+* The database should store user information such as name, email, birthdate, title, graduation year, university, and role.
+* Based on their role, the database should store additional information about a user. Graduates (Skill, work experience, any other education) - Career director (Experience, last syllabus edition date).
+* Job postings should be stored in the database, including details such as job title, description, required skills, and company information.
+* User access rights and roles should be stored in the database to control access to different parts of the platform.
+* The database should store historical data for reporting purposes.
 
-The database should store user profiles, including information such as name, email, role, and skills.
-Job postings should be stored in the database, including details such as job title, description, required skills, and company information.
-The database should track user interactions, such as job applications, appointments scheduled, and inquiries made.
-User access rights and roles should be stored in the database to control access to different parts of the platform.
-The database should store historical data for trend analysis and reporting purposes, including past job trends and user activity.
+## Design constraints
+The process should keep in mind the [Magneto](https://www.magneto365.com/es) identity. 
