@@ -1,1 +1,1 @@
-We have not references.
+We only refer to [Magneto](https://www.magneto365.com/es) as the stakeholder for this educational project.
