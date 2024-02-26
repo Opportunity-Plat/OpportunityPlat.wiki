@@ -1,5 +1,26 @@
 ## External Interfaces
-As a platform, we have network interfaces, where the system can interact to connect to different internet networks to be able to use the platform and comply with the functionalities of the dashboard, registration and reading of labor trends.
+User Registration Form: Allows new users to create an account; input from users; valid email format for email, at least 8 characters long for password; user-triggered; related to user authentication; screen format with email, password, and optional fields; data formats for email (text) and password (text); "Registration Successful" or error messages.
+
+User Registration Form:
+* Allows new users to create an account.
+* Input from users. 
+* Valid email format for email, at least 8 characters long for a password.
+* Related to user authentication. 
+* Successful confirmation or error messages.
+
+Name of the item; 
+* Description of purpose; 
+* Source of input or destination of output; 
+* Valid range, accuracy, and/or tolerance;
+* Units of measure; 
+* Timing; 
+* Relationships to other inputs/outputs; 
+* Screen formats/organization; 
+* Window formats/organization; 
+* Data formats; 
+* Command formats; 
+* End messages.
+
 
 ## Functions
 The platform's functions are: 
