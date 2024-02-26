@@ -9,13 +9,18 @@ Our product is a platform where different types of professionals (university gra
 
 * Our PERSPECTIVE is that our platform can reach various universities nationwide, enabling graduates to find employment easily and creating more opportunities for individuals regardless of their alma mater. 
 
-* The FUNCTIONALITIES of our platform are diverse. One of them is to separate user types - graduates and program directors - to avoid confusion among users accessing our website. Another feature is that the platform will display a data analytics dashboard accessible only to program directors. The final functionality of our platform will be to showcase trends in the job market, highlighting different university programs and current trending skills.
+* The FUNCTIONALITIES of our platform are diverse. 
+  * One of them is to separate user types - graduates and program directors - to avoid confusion among users accessing our website. 
+  * Another feature is that the platform will display a data analytics dashboard accessible only to program directors.
+  * The final functionality of our platform will be to showcase trends in the job market, highlighting different university programs and current trending skills.
 
-* USER CHARACTERISTICS: Graduates can access the job market through our platform, evaluating their opportunities based on available job offers. Career Directors can access the dashboard to inform themselves and the university.
+* USER CHARACTERISTICS: 
+  * Graduates can access the job market through our platform, evaluating their opportunities based on available job offers.
+  * Career Directors can access the dashboard to inform themselves and the university.
 
 * Our LIMITATIONS include: 
-                      - The Database. 
-                      - It is challenging to obtain test cases that are relevant to the product's target audience. 
+  * The Database. 
+  * It is challenging to obtain test cases that are relevant to the product's target audience. 
 
 ## Definitions
 * Graduate: A person who has just completed their studies and has received recognition of their academic achievement, such as a graduation diploma, to enter the job market.
