@@ -49,6 +49,8 @@
 * Graduates can update their skills and qualifications on their profiles.
 * Career directors can provide feedback and recommendations to graduates for improving their job search.
 
+**Note:** For more information please go to the [dashboard board](https://github.com/orgs/Opportunity-Plat/projects/1/views/1) 
+
 ## Usability Requirements
 * The platform should have an intuitive interface for easy navigation.
 * The platform should be accessible on multiple devices.
@@ -56,3 +58,18 @@
 * Users should be able to customize their profiles according to their preferences.
 * The search mechanism should be fast and efficient.
 
+## Performance Requirements
+* The platform should support a minimum of 250 simultaneous users during peak hours.
+* Response times for user interactions should be less than 1 second.
+* The system should be able to process at least 100 search queries per minute.
+* The platform should be able to handle up to 200 user registrations per day.
+* Response times for generating reports should be less than 20 seconds.
+* Response times for loading dashboard data should be less than 10 seconds.
+
+## Logical database requirements
+
+The database should store user profiles, including information such as name, email, role, and skills.
+Job postings should be stored in the database, including details such as job title, description, required skills, and company information.
+The database should track user interactions, such as job applications, appointments scheduled, and inquiries made.
+User access rights and roles should be stored in the database to control access to different parts of the platform.
+The database should store historical data for trend analysis and reporting purposes, including past job trends and user activity.
