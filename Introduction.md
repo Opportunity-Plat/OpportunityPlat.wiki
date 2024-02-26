@@ -7,13 +7,13 @@ Our scope will be to make our platform accessible to universities nationwide, pr
 ## Product Overview
 Our product is a platform where different types of professionals (university graduates, technicians, graduates with specialization, master's, and doctorate degrees, among others) can access the job market to explore their employment opportunities. 
 
-* 1.3.1. Our PERSPECTIVE is that our platform can reach various universities nationwide, enabling graduates to find employment easily and creating more opportunities for individuals regardless of their alma mater. 
+* Our PERSPECTIVE is that our platform can reach various universities nationwide, enabling graduates to find employment easily and creating more opportunities for individuals regardless of their alma mater. 
 
-* 1.3.2. The FUNCTIONALITIES of our platform are diverse. One of them is to separate user types - graduates and program directors - to avoid confusion among users accessing our website. Another feature is that the platform will display a data analytics dashboard accessible only to program directors. The final functionality of our platform will be to showcase trends in the job market, highlighting different university programs and current trending skills.
+* The FUNCTIONALITIES of our platform are diverse. One of them is to separate user types - graduates and program directors - to avoid confusion among users accessing our website. Another feature is that the platform will display a data analytics dashboard accessible only to program directors. The final functionality of our platform will be to showcase trends in the job market, highlighting different university programs and current trending skills.
 
-* 1.3.3. USER CHARACTERISTICS: Graduates can access the job market through our platform, evaluating their opportunities based on available job offers. Career Directors can access the dashboard to inform themselves and the university.
+* USER CHARACTERISTICS: Graduates can access the job market through our platform, evaluating their opportunities based on available job offers. Career Directors can access the dashboard to inform themselves and the university.
 
-* 1.3.4. Our LIMITATIONS include: 
+* Our LIMITATIONS include: 
                       - The Database. 
                       - It is challenging to obtain test cases that are relevant to the product's target audience. 
 
