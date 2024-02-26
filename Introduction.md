@@ -23,4 +23,4 @@ Our product is a platform where different types of professionals (university gra
   * It is challenging to obtain test cases that are relevant to the product's target audience. 
 
 ## Definitions
-* Graduate: A person who has just completed their studies and has received recognition of their academic achievement, such as a graduation diploma, to enter the job market.
+* **Graduate:** A person who has just completed their studies and has received recognition of their academic achievement, such as a graduation diploma, to enter the job market.
