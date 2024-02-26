@@ -27,9 +27,24 @@ User Login Form
 
 
 ## Functional requirements
-The platform's functions are: 
+* Landing page with options menu.
 * Register users (Graduate or Career Director).
-* Show current trends in the workplace. 
-* Show the database through a dashboard, showing the careers and skills that current companies are looking for. 
-* Race directors are the only ones who will be able to access the control panel to observe the data analysis. 
-* Graduates will be able to see their opportunities in the labor market within our platform. 
+* Assign roles to users.
+* Users login.
+* Users must have access to different menus based on their roles.
+* Search mechanism with filters.
+* Show current trends in the workplace.
+* Users can consult inquiries.
+* Show the database through a dashboard.
+* Companies must be able to insert job opportunities.
+* Companies should be able to define the skills and education needed for a job.
+* Show the careers and skills that current companies are looking for.
+* Carrer directors are the only ones who will be able to access the control panel.
+* Carrer directors are the only ones who will be able to observe data analysis. 
+* Graduates will be able to see their opportunities in the labor market.
+* The system must display current trends in education.
+* Graduates can upload their resumes.
+* Career directors can track the progress of graduates in their job search.
+* Graduates can receive notifications about job opportunities that match their skills and interests.
+* Graduates can update their skills and qualifications on their profiles.
+* Career directors can provide feedback and recommendations to graduates for improving their job search.
