@@ -1,0 +1,1 @@
+1. Architecture: We decided that due to the number of actors, we would use a microservices architecture.
