@@ -12,6 +12,10 @@
 
 ![WhatsApp Image 2024-03-10 at 2 17 37 PM](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/90456ee6-ee8c-4175-b75d-624624af3ed5)
 
+**Mockup**
+
+https://www.figma.com/proto/pIsyLT393OFI9Isi3b2Qdy/OpportunityPlat?type=design&node-id=60-58&t=CwtE7yaJTjcpvKEw-1&scaling=scale-down-width&page-id=0%3A1&starting-point-node-id=60%3A58&mode=design
+
 **Video Link**
 
 https://eafit-my.sharepoint.com/:v:/g/personal/srodrigu24_eafit_edu_co/EVp3PMCLr7tAhSJxOGt-hGoB1BL-e_i9_hFRZGZ1BbXjGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wVCT9X
