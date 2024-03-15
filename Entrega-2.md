@@ -19,7 +19,9 @@ https://eafit-my.sharepoint.com/:v:/g/personal/srodrigu24_eafit_edu_co/EVp3PMCLr
 **Project Management**
 
 Santiago Rodríguez: Developed the web development part of our platform shown in the video, did the mockup and explain the problem in the video.
+
 Juan Esteban Barrios: Developed the data shown in the video that is within our platform, showed the data and explain class diagram.
+
 Santiago Celis: Developed the deployment, class, and component diagrams and explain deployment diagram.
 
 The platform we will work on, we will try to change the technology for the interface of said platform.
