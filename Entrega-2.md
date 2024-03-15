@@ -12,3 +12,15 @@
 
 ![WhatsApp Image 2024-03-10 at 2 17 37 PM](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/90456ee6-ee8c-4175-b75d-624624af3ed5)
 
+**Video Link**
+
+https://eafit-my.sharepoint.com/:v:/g/personal/srodrigu24_eafit_edu_co/EVp3PMCLr7tAhSJxOGt-hGoB1BL-e_i9_hFRZGZ1BbXjGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wVCT9X
+
+**Project Management**
+
+Santiago Rodríguez: Developed the web development part of our platform shown in the video, did the mockup and explain the problem in the video.
+Juan Esteban Barrios: Developed the data shown in the video that is within our platform, showed the data and explain class diagram.
+Santiago Celis: Developed the deployment, class, and component diagrams and explain deployment diagram.
+
+The platform we will work on, we will try to change the technology for the interface of said platform.
+
