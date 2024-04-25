@@ -2,9 +2,26 @@
 
     1.1. Deployment Diagram.
 
-https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/da64b0a7-2972-4f05-b0dd-bf4f2c5c2552
+![Deployment Diagram](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/0cdb2076-fb4b-443c-bbd2-6c49ed00211d)
 
-    1.2. Component Diagram.
 
-https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/442c4771-6bea-48c0-8d2f-60fe60a63199
+    1.2. Component Diagram
 
+
+
+![Component Diagram](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/41e2f6b9-0f26-476b-b38b-9db5d7cadf94)
+
+
+     1.3. Data Model
+
+
+![Class Diagram](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/1550b20f-f452-4304-a1f1-173ca2fd0991)
+
+
+
+
+2. Corporate Image
+
+![logo](https://github.com/Opportunity-Plat/OpportunityPlat/assets/111029303/7d14e14b-3208-4bf4-b62a-961e70903cff)
+
+3. 
